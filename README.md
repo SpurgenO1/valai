@@ -2,6 +2,10 @@
 
 An evidence-driven AI honeypot prototype for cybercrime suspect profiling. VALAI means "net" in Tamil.
 
+A honeypot is a decoy account that scammers believe is a real victim. VALAI chats under an officer's rules, asks for the evidence still missing, and links accounts that share a UPI ID or phone number.
+
+**Rule-based prototype. The AI language model is planned.**
+
 Built for TN Police Hackathon 2026, problem statement 3. This is a student prototype with sample data and simulated messaging. It is not an official police website.
 
 ## Try it
@@ -44,6 +48,25 @@ Supporting tools:
 - Account map: shows accounts that share a payment ID, phone number, social handle, website or bank detail.
 - Officer review: each finding and each link can be accepted or rejected. A rejected finding no longer links accounts.
 - Evidence report: case reference, officer remarks, findings with source messages, suggested follow-up, original messages and a SHA-256 hash. It can be copied, saved as text or CSV, or printed to PDF.
+
+## Problem statement 3: what is covered
+
+| Requirement | Status | In this prototype |
+| --- | --- | --- |
+| (a) Social media and messaging | Simulated | Telegram and Messenger chats run in the page. Live connections are planned. |
+| (b) E-commerce websites | Simulated | One sample shop chat. Working with real test websites is planned. |
+| (c) Case creation | Partly | Case reference and officer remarks. Full case details are planned. |
+| (d) Autonomous conversation | Partly | Reads each message, reacts and picks the next question using rules. A language model is planned. |
+| (e) Multi-agent architecture | Planned | Conversation, extraction, matching and reporting run as rules in one page today. |
+| (f) Information extraction | Working | Names, phones, UPI IDs, bank details, websites and places, each tied to its message. |
+| (g) Cross-platform matching | Working | Shared details and similar scripts are linked, on sample data. |
+| (h) Fraud pattern analysis | Working | Possible fraud type, with the words and messages behind it. |
+| (i) Dashboard | Working | All sample chats, their status, evidence and links in one place. |
+| (j) Investigator controls | Working | Approval, limits, takeover, review and an audit log. |
+| (k) Suspect account profile | Partly | Findings for each account are listed in the report. |
+| (l) Evidence preservation | Partly | Original messages and a SHA-256 hash. Secure storage is planned. |
+| (m) Reports and export | Partly | Print to PDF, and save as CSV. XLSX is planned. |
+| (n) Common connector design | Planned | Not in this prototype. |
 
 ## What is real and what is simulated
 
